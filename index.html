@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="全国のつくり手と飲食店をつなぐ、OPEN PROの業務用食材・開業支援プラットフォーム。">
+  <title>OPEN TABLE｜つくる人と、店をひらく人をつなぐ。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OPEN TABLE トップへ">
+      <span class="brand-mark">OT</span>
+      <span><strong>OPEN TABLE</strong><small>powered by OPEN PRO</small></span>
+    </a>
+    <button class="menu-button" aria-label="メニューを開く" aria-expanded="false">MENU</button>
+    <nav class="global-nav" aria-label="メインメニュー">
+      <a href="#producers">生産者を探す</a>
+      <a href="#about">私たちについて</a>
+      <a href="#partners">開業パートナー</a>
+      <a class="nav-cta" href="#entry">掲載・参加する <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-photo" role="img" aria-label="日本の田園風景"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">FROM THE FIELD TO YOUR TABLE</p>
+        <h1>つくる人と、<br><em>店をひらく人</em>を<br>つなぐ。</h1>
+        <p class="hero-copy">全国の生産者が育てた、まだ知られていない食材。<br>その物語ごと、次の一皿へ。</p>
+        <div class="hero-actions">
+          <a class="button button-accent" href="#producers">生産者・食材を探す <span>→</span></a>
+          <a class="text-link light" href="#entry">生産者として掲載する <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-stat"><strong>5,000<span>+</span></strong><small>店舗内装実績</small></div>
+      <p class="scroll-label">SCROLL TO DISCOVER</p>
+    </section>
+
+    <section class="intro section" id="about">
+      <div>
+        <p class="eyebrow">OUR MISSION</p>
+        <h2>いい店は、<br>いい出会いから<br>できていく。</h2>
+      </div>
+      <div class="intro-copy">
+        <p>食材をつくる人。空間をつくる人。店の未来を支える人。</p>
+        <p>OPEN TABLEは、飲食店づくりに必要なプロフェッショナルが、肩書きを越えて出会える場所です。顔の見えるつながりから、まだ世の中にない店を一緒につくります。</p>
+        <div class="principles">
+          <span><b>01</b>顔が見える</span><span><b>02</b>物語が届く</span><span><b>03</b>直接つながる</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="producer-section section" id="producers">
+      <div class="section-heading">
+        <div><p class="eyebrow">MEET THE PRODUCERS</p><h2>全国のつくり手</h2></div>
+        <p>飲食店との業務用取引を希望する生産者と、<br>その想いが詰まった商品をご紹介します。</p>
+      </div>
+      <div class="filters" aria-label="生産者絞り込み">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="生産者名・商品名・地域で検索"></label>
+        <label><span>カテゴリ</span><select id="categoryFilter"><option value="">すべて</option></select></label>
+        <label><span>地域</span><select id="regionFilter"><option value="">全国</option></select></label>
+      </div>
+      <div id="producerGrid" class="producer-grid" aria-live="polite"></div>
+      <p id="resultEmpty" class="empty-state" hidden>条件に合う生産者が見つかりませんでした。</p>
+      <div class="center"><button id="showAllButton" class="button button-outline">すべての生産者を見る <span>→</span></button></div>
+    </section>
+
+    <section class="story-strip">
+      <div class="story-image"></div>
+      <div class="story-content">
+        <p class="eyebrow light">THE STORY BEHIND</p>
+        <blockquote>「名前のない食材にも、<br>つくった人の人生がある。」</blockquote>
+        <p>価格やスペックだけでは伝わらない、土地のこと、つくり方のこと、始めた理由。OPEN TABLEは、その背景まで飲食店へ届けます。</p>
+      </div>
+    </section>
+
+    <section class="partners section" id="partners">
+      <div class="section-heading partner-heading">
+        <div><p class="eyebrow">BUILD YOUR TEAM</p><h2>店づくりの仲間を、<br>ここで見つける。</h2></div>
+        <p>開業案件ごとに、登録パートナーが提案。<br>比較し、話し、納得できるプロを選べます。</p>
+      </div>
+      <div class="partner-layout">
+        <ol class="partner-list">
+          <li><span>01</span><div><b>生産者・食材</b><small>地域の魅力を一皿に</small></div><i>→</i></li>
+          <li><span>02</span><div><b>ロゴ・店舗ツール</b><small>店の世界観を形に</small></div><i>→</i></li>
+          <li><span>03</span><div><b>SNS・写真・動画</b><small>開店前からファンづくり</small></div><i>→</i></li>
+          <li><span>04</span><div><b>士業・経営支援</b><small>事業の土台を整える</small></div><i>→</i></li>
+          <li><span>05</span><div><b>栄養・メニュー開発</b><small>選ばれる価値をつくる</small></div><i>→</i></li>
+        </ol>
+        <div class="bid-card">
+          <div class="bid-visual"><img src="assets/kitchen.jpg" alt="飲食店のキッチン"><span>OPEN PROJECT</span></div>
+          <div class="bid-body"><p>店舗オーナー向け</p><h3>あなたの店に必要なプロから、<br>提案を受け取りませんか？</h3><a class="button button-dark" href="#entry">開業プロジェクトを相談する <span>→</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="founder">
+      <div class="founder-copy">
+        <p class="eyebrow light">FOUNDER'S MESSAGE</p>
+        <h2>店をつくるだけでなく、<br>店が続くところまで。</h2>
+        <p>これまで5,000店舗以上の飲食店づくりに携わる中で、いい店には、いい仲間との出会いがあると実感してきました。生産者も、専門家も、飲食店も。それぞれの強みが正しく出会い、長く商売が続く仕組みをつくりたい。OPEN TABLEは、その想いから始まります。</p>
+        <div class="signature"><span>OPEN PRO 代表</span><strong>坂庭 稔和</strong></div>
+        <a class="text-link light" href="https://www.openpro.jp/" target="_blank" rel="noopener">OPEN PROについて <span>↗</span></a>
+      </div>
+      <div class="founder-photo"><img src="assets/sakaniwa.png" alt="OPEN PRO代表 坂庭稔和"></div>
+    </section>
+
+    <section class="entry section" id="entry">
+      <p class="eyebrow">JOIN THE TABLE</p>
+      <h2>あなたの仕事が、<br>次の店をつくる。</h2>
+      <div class="entry-options">
+        <a href="https://forms.google.com/" target="_blank" rel="noopener"><span>FOR PRODUCERS</span><h3>生産者として掲載する</h3><p>会社・商品情報をフォームから登録</p><i>↗</i></a>
+        <a href="https://forms.google.com/" target="_blank" rel="noopener"><span>FOR PARTNERS</span><h3>開業パートナーに登録する</h3><p>専門領域と実績をフォームから登録</p><i>↗</i></a>
+        <a href="https://www.openpro.jp/form/index.html" target="_blank" rel="noopener"><span>FOR RESTAURANTS</span><h3>開業・仕入れを相談する</h3><p>店づくりの相談からお聞かせください</p><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><strong>OPEN TABLE</strong><span>つくる人と、店をひらく人をつなぐ。</span></div>
+    <div><p>OPERATED BY</p><a href="https://www.openpro.jp/" target="_blank" rel="noopener">OPEN PRO ↗</a></div>
+    <small>© 2026 OPEN TABLE / OPEN PRO</small>
+  </footer>
+
+  <dialog id="producerDialog" class="producer-dialog">
+    <button class="dialog-close" aria-label="閉じる">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
